@@ -1,0 +1,26 @@
+{
+    "name": "Larje.Ads.UnityAds",
+    "rootNamespace": "Larje.Ads.UnityAds",
+    "references": [
+        "Larje.Core",
+        "UniTask",
+        "UnityEngine.Advertisements"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "LARJE_UNITY_ADS"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.ads",
+            "expression": "4.0.0",
+            "define": "LARJE_UNITY_ADS"
+        }
+    ],
+    "noEngineReferences": false
+}

@@ -1,0 +1,21 @@
+{
+  "name": "com.larje.ads-unity",
+  "version": "0.1.0",
+  "displayName": "Larje Ads Unity Ads",
+  "description": "Unity Ads (com.unity.ads 4.x) provider for Larje Core IAdsService: banner, interstitial with cooldown, rewarded (UniTask<bool>), retrying loads, no-ads mode. Zenject installer replaces the simulated ads service.",
+  "unity": "6000.3",
+  "author": {
+    "name": "cheesefucker",
+    "email": "58228530+cheesefucker@users.noreply.github.com",
+    "url": "https://github.com/cheesefucker"
+  },
+  "dependencies": {
+    "com.larje.core": "0.1.0"
+  },
+  "keywords": [
+    "larje",
+    "ads",
+    "unity-ads",
+    "monetization"
+  ]
+}

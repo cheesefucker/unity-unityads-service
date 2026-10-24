@@ -1,0 +1,34 @@
+{
+    "name": "Larje.Ads.UnityAds.Zenject",
+    "rootNamespace": "Larje.Ads.UnityAds.Zenject",
+    "references": [
+        "Larje.Core",
+        "Larje.Core.Zenject",
+        "Larje.Ads.UnityAds",
+        "Zenject",
+        "UnityEngine.Advertisements"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "LARJE_ZENJECT",
+        "LARJE_UNITY_ADS"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.larje.zenject",
+            "expression": "9.0.0",
+            "define": "LARJE_ZENJECT"
+        },
+        {
+            "name": "com.unity.ads",
+            "expression": "4.0.0",
+            "define": "LARJE_UNITY_ADS"
+        }
+    ],
+    "noEngineReferences": false
+}
